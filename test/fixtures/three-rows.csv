@@ -1,0 +1,4 @@
+id,HEADLINE,PRICE:number,SHOW_TERMS:boolean,PRODUCT_SHOT:upload,NOTE
+sku-1,"Now £19, today only",19,yes,upl_aaa,"He said ""hi"""
+sku-2,This headline is far too long for the template's forty character limit,24,no,upl_bbb,
+sku-3,Back in stock,,true,,

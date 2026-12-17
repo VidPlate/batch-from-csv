@@ -1,0 +1,8 @@
+node_modules/
+.env
+*.log
+outputs/
+results*.csv
+!test/fixtures/*.csv
+.DS_Store
+rows.csv

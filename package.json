@@ -1,0 +1,14 @@
+{
+  "name": "vidplate-batch-from-csv",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CSV rows to POST /renders/batch: one render of your own VidPlate template per row, with a results CSV.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/batch-from-csv.test.mjs"
+  }
+}
